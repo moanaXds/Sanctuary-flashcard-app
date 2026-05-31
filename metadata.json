@@ -1,0 +1,6 @@
+{
+  "name": "Sanctuary",
+  "description": "A serene, offline-first vertical mobile flashcard application focused on tactile neomorphism, calmness, and productive review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

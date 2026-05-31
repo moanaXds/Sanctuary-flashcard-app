@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build outputs  
+dist/
+build/
+
+# Source files (if publishing compiled version only)
+src/
+*.ts
+*.tsx
+!*.d.ts
+
+# Development files
+*.map
+.env*
+.env.local
+
+# Configuration files
+vite.config.ts
+tsconfig.json
+.editorconfig
+.eslintignore
+.prettierignore
+
+# Documentation & Examples
+README.md
+CONTRIBUTING.md
+CHANGELOG.md
+docs/
+examples/
+
+# GitHub
+.github/
+
+# Testing
+coverage/
+.nyc_output/
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Miscellaneous
+.DS_Store
+*.log
+.turbo/
+.cache/
